@@ -7,6 +7,7 @@ On GitHub, click **Use this template → Create a new repository**. Set the owne
 - [ ] In the `.toc`, fill in `Title`, `Notes`, `Author` and `Version`, rename `MyAddonDB`, and update the `.lua` file name at the bottom.
 - [ ] In `.pkgmeta`, change `package-as: MyAddon` to your addon's name.
 - [ ] In the `.lua` file, rename `MyAddonDB`, `SLASH_MYADDON1`, `SlashCmdList.MYADDON` and `/myaddon`.
+- [ ] Build any windows with the shared theme in `Theme.lua` (see the comment at the top of `MyAddon.lua`). Keep `Theme.lua` identical to the copy in the other ICC-Addons, so they all look the same.
 - [ ] Replace this README with your own, using the outline below.
 - [ ] Add your addon to the list on the ICC-Addons profile page (the `.github` repo, file `profile/README.md`).
 
@@ -45,3 +46,4 @@ Version 0.1.0 · By **YourName** · Made for WoW Forever (interface 16001)
 |---|---|
 | `/myaddon` | Show the current status |
 | `/myaddon on` · `/myaddon off` | Turn the addon on or off |
+| `/myaddon config` | Open the settings window |
