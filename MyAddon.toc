@@ -3,7 +3,7 @@
 ## Notes: One sentence about what the addon does.
 ## Author: YourName
 ## Version: 0.1.0
-## SavedVariables: MyAddonDB
+## SavedVariables: MyAddonDB, ICCAddonsDB
 
 Theme.lua
 MyAddon.lua

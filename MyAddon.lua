@@ -78,3 +78,11 @@ SlashCmdList.MYADDON = function(msg)
         Print("/myaddon on | off | config")
     end
 end
+
+-- ICC-Addons minimap button (see Theme.lua)
+select(2, ...).Theme.AddLauncher({
+    name = "My Addon",
+    icon = "Interface\\Icons\\INV_Misc_QuestionMark",
+    desc = "One line about what it does",
+    onClick = function() SlashCmdList.MYADDON("") end,
+})
